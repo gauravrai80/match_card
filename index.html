@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+     <title>Mind Game</title>
+</head>
+<body class="bg-purple-400 flex flex-col  items-center p-4  text-center">
+     <header class=" justify-center text-center  w-full ">
+      <h1 class="font-bold text-4xl  ">MATCHING CARD GAME</h1>
+      <div>
+          <button class=" m-3 bg-purple-900 text-white px-4 py-1 text-center text-xl rounded-xl shadow-xl transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-100 cursor-pointer " id="restart" onclick="restartGame()">Restart Game </button>
+          <div class="score text-3xl font-semibold">Matched Pair :- <span id="matches">0</span></div>
+      </div>
+
+     </header>
+     <div class="max-w-xl w-full bg-purple-1 m-8 rounded-xl" id="gameContainer">
+          <div class="grid grid-cols-4 gap-4 p-4 bg-purple-300 rounded-xl shadow-xl backdrop-blur-xl" id="gameBoard">
+               <!-- card will genrated by javascript  -->
+          </div>
+     </div>
+
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <script src="script.js" defer></script>
+</body>
+</html>

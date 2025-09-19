@@ -1,0 +1,48 @@
+.card {
+    aspect-ratio: 1;
+    border-radius: 15px;
+    cursor: pointer;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+  .card:hover{
+    transform:scale(1.10)
+  }
+  .card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.5s;
+  }
+  
+  .card.flipped .card-inner {
+    transform: rotateY(180deg);
+  }
+  
+  
+  .card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+  }
+  
+  .card-back {
+    background: rgba(185, 26, 225, 0.8);
+    color: white;
+  }
+  
+  .card-front {
+    background: white;
+    border: 2px solid purple;
+    transform: rotateY(180deg);
+  }
+  
